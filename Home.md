@@ -2,5 +2,4 @@
 
 This is a QuickReach folder.This folder icon stay on the top of all Home screens and apps.
 
-
-!http://i.imgur.com/MpeoNBK.png
+![](http://i.imgur.com/MpeoNBK.png)
