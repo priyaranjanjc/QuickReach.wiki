@@ -8,7 +8,7 @@
 ![](http://i.imgur.com/kljL3se.png)
 
 
-###Select list of apps you want to access quickly.
+###In the app menu,Select list of apps you want to access quickly.
 
 ![](http://i.imgur.com/nNVO2l1.png)
 
